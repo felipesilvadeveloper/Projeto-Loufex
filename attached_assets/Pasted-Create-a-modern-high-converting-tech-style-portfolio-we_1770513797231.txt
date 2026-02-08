@@ -1,0 +1,125 @@
+Create a modern, high-converting, tech-style portfolio website for my web development company called Loufex Web Studio.
+
+The website must look premium, clean, and very professional, with a strong “technology / digital studio” vibe.
+
+IMPORTANT: All website text content must be written in Brazilian Portuguese (pt-BR). Only this prompt is in English.
+
+Main goals:
+
+Showcase my company as a professional web development studio
+
+Generate leads and conversions (ideal for Google Ads campaigns)
+
+Be fast, responsive, and SEO-friendly
+
+Have a clear call-to-action across the page (WhatsApp + Contact Form)
+
+RESPONSIVE REQUIREMENT (VERY IMPORTANT):
+
+The website must be 100% responsive and mobile-first
+
+Perfect layout on mobile, tablet, and desktop
+
+Buttons and text must be readable and well spaced on small screens
+
+Navigation must collapse into a mobile menu (hamburger)
+
+Visual style:
+
+Dark theme with modern gradients (blue/purple/cyan)
+
+Clean layout, premium typography, lots of spacing
+
+Smooth animations (subtle, not exaggerated)
+
+Tech design elements (glow effects, minimal icons, modern sections)
+
+Required pages/sections:
+
+Hero Section
+
+Strong headline in pt-BR about creating professional websites for companies
+
+Subheadline explaining benefits: speed, design, performance, conversion
+
+CTA buttons: “Solicitar orçamento” and “Falar no WhatsApp”
+
+Services Section
+
+Website creation for businesses
+
+Landing pages for ads (Google Ads focused)
+
+Responsive design
+
+SEO optimization
+
+Performance and speed optimization
+
+Maintenance and support
+
+Portfolio Section
+
+Showcase at least 6 project cards (use realistic placeholders)
+
+Each project card: name, short description, tech stack, “Ver projeto”
+
+Why choose Loufex
+
+Differentials: modern design, fast delivery, professional support, strategy, results
+
+Use a modern grid layout with icons
+
+Process Section
+
+Step-by-step: Briefing → Design → Development → Review → Launch
+
+Testimonials Section
+
+3 to 5 testimonials in pt-BR (realistic)
+
+FAQ Section
+
+Common questions about website price, delivery time, hosting, SEO, maintenance
+
+Contact Section
+
+Form with: name, email, company, message
+
+WhatsApp button and business email
+
+Footer
+
+Brand name, short description, social links, copyright
+
+Technical requirements:
+
+Use a modern tech stack (React + Tailwind preferred)
+
+Fully responsive for mobile and desktop
+
+High performance (Lighthouse-friendly)
+
+Clean semantic HTML for SEO
+
+Include meta tags for SEO and Open Graph
+
+Add a strong CTA above the fold and near the bottom
+
+Copywriting:
+
+Write strong, persuasive Brazilian Portuguese copy
+
+Focus on benefits: more clients, credibility, performance, conversion
+
+Use professional tone, not too informal
+
+Extra:
+
+Add a floating WhatsApp button
+
+Add a sticky navbar with smooth scrolling
+
+Add a “Get a Quote” CTA in multiple places
+
+Build the full website with clean code, beautiful UI, and ready to publish.
